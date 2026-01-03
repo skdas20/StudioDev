@@ -1,0 +1,43 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0f" />
+      <stop offset="100%" stop-color="#12121a" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff" />
+      <stop offset="100%" stop-color="#00a8cc" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)" />
+  
+  <!-- Accent glow -->
+  <ellipse cx="600" cy="315" rx="400" ry="200" fill="rgba(0, 212, 255, 0.1)" />
+  
+  <!-- Logo -->
+  <text x="100" y="120" font-family="system-ui, sans-serif" font-size="48" font-weight="bold" fill="#00d4ff">SKD</text>
+  
+  <!-- Name -->
+  <text x="100" y="280" font-family="system-ui, sans-serif" font-size="72" font-weight="bold" fill="#ffffff">Sumit Kumar Das</text>
+  
+  <!-- Title -->
+  <text x="100" y="360" font-family="system-ui, sans-serif" font-size="36" fill="#a0a0b0">Full Stack Developer &amp; Product Engineer</text>
+  
+  <!-- Tagline -->
+  <text x="100" y="440" font-family="system-ui, sans-serif" font-size="28" fill="#6b6b7b">Building real-world products across Web, AI, and Security</text>
+  
+  <!-- Tags -->
+  <rect x="100" y="500" width="120" height="40" rx="8" fill="rgba(0, 212, 255, 0.1)" stroke="rgba(0, 212, 255, 0.3)" stroke-width="1" />
+  <text x="160" y="527" font-family="system-ui, sans-serif" font-size="16" fill="#00d4ff" text-anchor="middle">React</text>
+  
+  <rect x="240" y="500" width="120" height="40" rx="8" fill="rgba(0, 212, 255, 0.1)" stroke="rgba(0, 212, 255, 0.3)" stroke-width="1" />
+  <text x="300" y="527" font-family="system-ui, sans-serif" font-size="16" fill="#00d4ff" text-anchor="middle">Next.js</text>
+  
+  <rect x="380" y="500" width="100" height="40" rx="8" fill="rgba(0, 212, 255, 0.1)" stroke="rgba(0, 212, 255, 0.3)" stroke-width="1" />
+  <text x="430" y="527" font-family="system-ui, sans-serif" font-size="16" fill="#00d4ff" text-anchor="middle">AI/ML</text>
+  
+  <rect x="500" y="500" width="120" height="40" rx="8" fill="rgba(0, 212, 255, 0.1)" stroke="rgba(0, 212, 255, 0.3)" stroke-width="1" />
+  <text x="560" y="527" font-family="system-ui, sans-serif" font-size="16" fill="#00d4ff" text-anchor="middle">Security</text>
+</svg>

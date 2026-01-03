@@ -1,0 +1,391 @@
+Contact Information
+
+Name: Sumit Kumar Das 
+
+Title: Full Stack Developer | Software Engineer (SDE) 
+
+
+Location: Kolkata, West Bengal, India 
+
+
+Phone: 8017081246 
+
+
+Email: skdas5405@gmail.com 
+
+
+LinkedIn: www.linkedin.com/in/sumitkumardas-ai 
+
+Summary
+Sumit is a Software Development Engineer specializing in designing and developing reliable, scalable, and secure systems. Over the past two years, he has worked with IIIT Delhi, Wipro DICE, and various startups on projects involving web development, AI applications, WebRTC platforms, and cybersecurity solutions. He has delivered solutions for over 12 brands and independent clients across industries such as healthcare, fintech, retail, and SaaS. He actively contributes to open-source projects and competitive programming.
+
+
+
+
+Experience
+UrsDigitally
+
+
+Role: Product Engineering Intern 
+
+
+Dates: November 2025 - Present (3 months) 
+
+
+Location: Kolkata, West Bengal, India 
+
+Vaultx
+
+
+Role: Founder and Developer 
+
+
+Dates: December 2025 - Present (2 months) 
+
+
+Details: Built VaultX, an ultra-lightweight, zero-trust CLI secrets management tool for developers with 900+ npm downloads. Architected a cryptographically secure secrets management system and optimized Rust binary to 2MB with WebAssembly integration.
+
+
+Agadhanimus Technologies
+
+
+Role: SDE Intern 
+
+
+Dates: July 2025 - Present (7 months) 
+
+IEM UEM Generative AI CoE
+
+
+Role: Core Member 
+
+
+Dates: March 2025 - Present (11 months) 
+
+GirlScript Summer of Code
+
+
+Role: Project Administrator (July 2025 - Nov 2025) 
+
+
+Role: Contributor (Oct 2024 - Sept 2025) 
+
+Health Seva At Your Home
+
+
+Role: Tech Development Intern 
+
+
+Dates: June 2025 - October 2025 (5 months) 
+
+IEM IEDC
+
+
+Role: Developer 
+
+
+Dates: July 2024 - October 2025 (1 year 4 months) 
+
+DevFest
+
+
+Role: Team Lead 
+
+
+Dates: October 2024 - September 2025 (1 year) 
+
+Hacktoberfest
+
+
+Role: Contributor 
+
+
+Dates: October 2024 - September 2025 (1 year) 
+
+Innov AI
+
+
+Role: Site Architect 
+
+
+Dates: September 2024 - September 2025 (1 year 1 month) 
+
+IEM CySec Club
+
+
+Role: Co-Founder 
+
+
+Dates: July 2024 - September 2025 (1 year 3 months) 
+
+PRASUNET COMPANY
+
+
+Role: Machine Learning Intern 
+
+
+Dates: March 2025 - April 2025 (2 months) 
+
+
+Details: Implemented Churn Prediction Model using Reinforcement Learning.
+
+iOS Club - VIT Bhopal
+
+
+Role: Artificial Intelligence Intern 
+
+
+Dates: September 2024 - October 2024 (2 months) 
+
+CodSoft
+
+
+Role: Java Development Intern 
+
+
+Dates: July 2024 - August 2024 (2 months) 
+
+Indraprastha Institute of Information Technology, Delhi (IIIT Delhi)
+
+
+Role: Cyber Security Intern 
+
+
+Dates: May 2024 - August 2024 (4 months) 
+
+
+Details: The program was conducted under IIIT Delhi Bootcamps and certified by MNCs like Microsoft and Adobe.
+
+Prodigy InfoTech
+
+
+Role: Web Development Intern 
+
+
+Dates: June 2024 - July 2024 (2 months) 
+
+Education
+
+Institute of Engineering & Management (IEM): Bachelor of Technology (BTech), Computer Science, Cyber security specialization (July 2023 - June 2027).
+
+
+Ramakrishna Mission Institute of Culture: French (June 2024 - July 2027).
+
+St. Joseph and Mary's School: High School Diploma, Mathematics and Computer Science (January 2012 - May 2023).
+
+
+Blue Bird Public School: (January 2009 - December 2011).
+
+
+The Modern Academy, Kolkata: (January 2007 - January 2009).
+
+Skills & Languages
+
+Top Skills: Application Management Systems, CI/CD , Scalable Architecture.
+
+
+
+Languages: French (Elementary) , English (Full Professional) , Bengali (Native or Bilingual), Hindi (Professional Working).
+
+
+
+Certifications
+Advanced SQL 
+
+Offensive Penetration Testing 
+
+Advanced Java Specialization 
+
+Designing a Machine Learning Solution 
+
+Information Theory 
+
+Achievements
+
+Delivered digital solutions for 15+ Established Brands all over Inida
+
+Worked as a SDE in 5 Consultancy 
+
+Developed VaultX (Verified downloads crossed 1000 in one week in npmjs)
+
+Runner Up in 3 state level Hackathons
+
+High School Topper 
+
+Blue Belt In Muaythay 
+
+
+
+
+
+
+Here is the text content from the uploaded resume:
+
+Contact Information
+
+Name: SUMIT KUMAR DAS 
+
+
+Phone: +91 8017081246 
+
+
+Email: skdas5405@gmail.com 
+
+
+Links: github.com/skdas20 | linkedin.com/in/sumitkumardas-ai 
+
+Summary
+Software Developer with a track record of building real-world products in web, AI, and cybersecurity. 
+
+Expertise in Java Full Stack development, scalable system design, and open-source contribution. 
+
+Driven to apply skills to impactful, intelligent systems, particularly in Generative and Explainable AI. 
+
+Experience
+
+SDE Intern - Catchaxe.com (Sep 2025 – Present) 
+
+
+Worked on cloud scaling and AI-oriented full-stack projects (backend optimization, deployment automation). 
+
+Contributed to end-to-end system enhancements for better scalability and distributed processing. 
+
+
+Product Engineering Intern - UrsDigitally (Nov 2025 – Present) 
+
+
+Worked on AMS systems with advanced data analytics integrations. 
+
+Worked on end-to-end design and deployment of customized WordPress and Joomla theme sites. 
+
+
+SDE Intern - Agadhanimus Technologies (Jun 2025 – Present) 
+
+
+Built/customized multi-vendor e-commerce backends and responsive UIs; improved page TTI by ~25%. 
+
+Implemented a Google-Meet-style WebRTC app with classroom tools and role controls. 
+
+
+Tech Development Intern - Health Seva (Jun 2025 – Aug 2025) 
+
+
+Delivered React frontend + ASP.NET backend modules; strengthened deployment and logging. 
+
+Converted stakeholder requirements into fast, secure releases. 
+
+
+AI Intern - Wipro (Sep 2024 – Nov 2024) 
+
+
+Designed ML pipelines (TensorFlow, scikit-learn) with automated preprocessing; cut experiment time ~30%. 
+
+Integrated predictive models into internal dashboards with monitoring hooks. 
+
+
+Cybersecurity Intern - IIIT Delhi (May 2024 – Aug 2024) 
+
+
+Performed vulnerability assessments on 10+ systems; closed high-risk issues and cut MTTR ~20%. 
+
+Built SIEM scripts for near-real-time detection; led OWASP sessions for 15 peers. 
+
+
+R&D Intern - IEMA Research Foundation (Mar 2024 – Present) 
+
+
+Prototype: UI wireframe → HTML/CSS generator. 
+
+Meeting transcription & summarization agent for internal automation (NLP). 
+
+Projects
+
+EduMeet (WebRTC) 
+
+Pre-tuned bitrates for superior A/V quality vs typical defaults; real-time translation; collaborative canvas. 
+
+Low-latency SFU routing; session recording; granular host controls; JWT-gated rooms with role permissions. 
+
+
+MelomV 
+
+Emotion-driven music player (CNN + face/gesture recognition). 
+
+Built a robust preprocessing pipeline (face landmarks + gesture cues) and latency-optimized inference for smooth UX. 
+
+
+Skeo-Trace 
+
+Blockchain traceability for organic products (web3 + RBAC). 
+
+Designed immutable audit trails with role-scoped smart-contract functions for producers, certifiers, and retailers. 
+
+
+AI-driven Maternal & Mental Health Tracking Systems 
+
+Interpretable ML for multimodal health signals, dashboards for clinicians/caregivers. 
+
+Focus on explainability and early-risk surfacing; privacy-aware data handling and consent flows. 
+
+
+DiGilex AI 
+
+GenAI document generator for legal/enterprise templates. 
+
+Template-conditioned prompts with content blocks, version history, and guardrails for sensitive terms. 
+
+
+RL-Based Churn Predictor 
+
+Churn modeling with policy-aware reinforcement signals and explainability hooks. 
+
+Integrates feature drift checks and threshold calibration for stable, business-aligned alerts. 
+
+Skills
+
+Languages: Java, Python, C++, JavaScript/TypeScript, SQL 
+
+
+Web/Backend: React.js, Spring Boot, ASP.NET, Express.js, REST, Microservices 
+
+
+Databases: PostgreSQL, MySQL, MongoDB 
+
+
+AI/ML: TensorFlow, PyTorch, scikit-learn, NLP, CV, (basic) RL 
+
+
+Security: Burp, Metasploit, Wireshark, OWASP, risk assessment 
+
+
+DevOps/Tools: Git/GitHub, Docker, Confluence, MS Office 
+
+Achievements & Certifications
+Certifications: Meta Certified Front-End Developer; IIIT-D Cybersecurity Training; University of Colorado - System Security; Spoken French (Ramakrishna Mission Institute of Culture). 
+
+Open Source: 800+ GitHub contributions (past year); Recognized Contributor & Project Administrator (Hacktoberfest, GSSOC, SWOC, DevFest). 
+
+
+Recommendations: Received 7+ Letters of Recommendation (LORs) from recognized startups and the French Embassy in India (Coordinator, Choose France Tour 2025). 
+
+
+Competitive Coding: 300+ LeetCode problems solved. 
+
+Hackathons: Finalist/Lead - DevFest, Hackoasis, SIH 2024; Runner-up IEMHacks 3.0 & Hack Spectrum 2025. 
+
+Education
+
+B.Tech, Computer Science & Engineering (Minor: Cybersecurity) 
+
+Institute of Engineering & Management, Kolkata 
+
+Expected May 2026 
+
+CGPA: 9.2 
+
+
+ISC (High School) 
+
+St. Joseph and Mary's School, Kolkata, 2023 
+
+GPA: 95%

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="signatureGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#00d4ff" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Stylized signature path for "Sumit Kumar Das" -->
+  <path
+    d="M20 70 Q30 30 50 50 Q70 70 80 40 Q90 20 100 50 L110 50 M120 30 L120 70 M120 50 Q140 30 150 50 Q160 70 150 50 M170 30 L170 70 M180 70 L180 30 Q200 30 200 50 Q200 70 180 70 M220 50 Q230 30 250 50 Q260 70 250 50 L250 70 M270 30 L270 70 M270 50 L290 50 M310 70 Q320 30 340 50 Q350 70 340 50 M360 30 Q380 30 380 50 Q380 70 360 70 Q340 70 360 50"
+    fill="none"
+    stroke="url(#signatureGradient)"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  
+  <!-- Name text -->
+  <text
+    x="200"
+    y="95"
+    text-anchor="middle"
+    fill="#a0a0b0"
+    font-size="12"
+    font-family="Inter, system-ui, sans-serif"
+  >
+    Sumit Kumar Das
+  </text>
+</svg>
