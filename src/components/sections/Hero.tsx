@@ -36,6 +36,12 @@ export function Hero() {
   const springX = useSpring(mouseX, { stiffness: 50, damping: 20 })
   const springY = useSpring(mouseY, { stiffness: 50, damping: 20 })
 
+  // Pre-compute all transforms at the top level (React hooks rules)
+  const orbX = useTransform(springX, (v) => -v * 0.5)
+  const orbY = useTransform(springY, (v) => -v * 0.5)
+  const portraitX = useTransform(springX, (v) => v * 0.3)
+  const portraitY = useTransform(springY, (v) => v * 0.3)
+
   useEffect(() => {
     if (prefersReducedMotion) return
 
@@ -102,8 +108,8 @@ export function Hero() {
         className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] rounded-full"
         style={{
           background: 'radial-gradient(circle, rgba(0, 212, 255, 0.1) 0%, transparent 70%)',
-          x: useTransform(springX, (v) => -v * 0.5),
-          y: useTransform(springY, (v) => -v * 0.5),
+          x: orbX,
+          y: orbY,
         }}
       />
 
@@ -248,8 +254,8 @@ export function Hero() {
                 prefersReducedMotion
                   ? {}
                   : {
-                      x: useTransform(springX, (v) => v * 0.3),
-                      y: useTransform(springY, (v) => v * 0.3),
+                      x: portraitX,
+                      y: portraitY,
                     }
               }
               className="relative z-10 -mt-16"
