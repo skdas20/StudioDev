@@ -228,6 +228,18 @@ export const galleryWorks: GalleryWork[] = [
     highlights: ['Zero-trust security', 'CLI interface', '1000+ downloads'],
     featured: true,
   },
+  {
+    id: 'developersumit',
+    title: 'DeveloperSumit Portfolio',
+    description: 'Kali Linux-themed personal portfolio showcasing full-stack development expertise, projects, and professional journey.',
+    url: 'https://developersumit.me/',
+    category: 'Corporate',
+    role: 'Full Build',
+    industry: 'Portfolio',
+    tech: ['Next.js', 'Three.js', 'Framer Motion', 'Tailwind'],
+    highlights: ['3D animations', 'Kali Linux theme', 'Project showcase'],
+    featured: true,
+  },
 ]
 
 export const categories = [
