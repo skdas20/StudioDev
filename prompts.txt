@@ -1,0 +1,64 @@
+Context: I need to generate the specifications and design logic for a real-time, interactive 3D hero section for my portfolio website.
+
+Reference Material: Please analyze the image saved in the codebase as picture.PNG. This image provides the baseline geometry, industrial/steampunk aesthetic, texturing style (rust/metal), and composition (centered circular vault door).
+
+Primary Goal: Transform the static concept in picture.PNG into a dynamic, fully interactive 3D experience. The aesthetic needs to shift from the warm tones of the reference image to a "bluish neon cyberpunk" theme. The central monitor must be the primary interactive element.
+
+Detailed Design Specifications
+1. The Main Vault Door Model (The Container)
+
+Geometry: Recreate the complex geometry from picture.PNG, including the heavy outer ring, locking bolts, hydraulic pistons, and the exposed intricate gear mechanisms on the right side.
+
+Texture & Material (Themed):
+
+Retain the heavy rust and weathered steel texture for realism.
+
+Crucial Change: The lighting must be "bluish neon." The metallic surfaces should reflect cold cyan and deep blue light instead of warm tones.
+
+Add "cyberpunk accents": The pressure gauges should emit a soft blue glow. Add subtle glowing blue wiring or data tape running along the conduits to enhance the neon theme.
+
+2. The Central CRT Terminal (The Interactive Hero)
+
+Geometry: This must be a separate, distinct mesh embedded in the center, not just part of the door texture. It needs depth.
+
+Screen Material: Instead of the retro green in the reference, the screen should glow with a cyan/bluish hue to match the new theme. It should have scanline effects and slight screen curvature.
+
+Initial State: On load, the screen displays the blinking command prompt seen in the reference: > access VaultX --user guest.
+
+3. Environment & Lighting (Bluish Neon Theme)
+
+Background: The abstract digital void should be dominated by deep blues, purples, and cyan data streams, replacing the darker tones of the reference.
+
+Lighting Setup:
+
+Key Light (Neon Rim): Strong, cold blue rim lighting from the sides to make the metallic edges and gears "pop."
+
+Screen Emission: The central CRT screen must act as a light source, casting a blue/cyan glow onto the surrounding rusty metal of the vault door.
+
+Ambient: Deep blue ambient occlusion to fill the shadows.
+
+4. Interactivity & Animation Logic (Crucial Requirements)
+
+General Reactivity: The entire model must feel "live." As the user moves their mouse around the viewport, the vault door should subtly rotate or parallax slightly to create depth. The gears should perhaps twitch slightly, indicating dormant power.
+
+Monitor Interaction Flow (The Main Hook):
+
+Hover State: When the mouse hovers over the central CRT terminal, it should highlight subtly (e.g., the screen glow intensifies, or the terminal mesh pushes forward slightly by a few pixels). The cursor changes to a pointer.
+
+Click/Zoom Action: Upon clicking the terminal:
+
+Camera Move: The camera smoothly zooms in toward the screen, or the terminal mesh translates forward significantly toward the user, occupying most of the view.
+
+Content Transition: The > access VaultX... text glitches away.
+
+New Content Display: The screen begins typing out the new portfolio phrases dynamically. The presentation should be punchy, using different font sizes or colors (within the neon blue palette) for emphasis:
+
+"I BUILD WEBSITES."
+
+"I DESIGN DREAMS."
+
+"BRINGING CONCEPTS TO LIFE."
+
+(Followed by a summarized list of strategies: e.g., "Zero-Trust Security | Scalable Architecture | AI Integration")
+
+Reset: Clicking outside the monitor reverses the animation, sending the terminal back into the door and returning to the initial prompt state.

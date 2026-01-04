@@ -1,25 +1,29 @@
 import { Hero } from '@/components/sections/Hero'
-import { Achievements } from '@/components/sections/Achievements'
-import { FeaturedProjects } from '@/components/sections/FeaturedProjects'
+import { MeetSumit } from '@/components/sections/MeetSumit'
 import { Services } from '@/components/sections/Services'
 import { Experience } from '@/components/sections/Experience'
-import { Skills } from '@/components/sections/Skills'
+import { FeaturedProjects } from '@/components/sections/FeaturedProjects'
+import { ExploreWorks } from '@/components/sections/ExploreWorks'
 import { OpenSource } from '@/components/sections/OpenSource'
+import { Achievements } from '@/components/sections/Achievements'
 import { Testimonials } from '@/components/sections/Testimonials'
 import { Contact } from '@/components/sections/Contact'
+import { Skills } from '@/components/sections/Skills'
 
-export default function HomePage() {
+export default function Home() {
   return (
-    <>
+    <main className="min-h-screen bg-background-primary text-text-primary selection:bg-accent/30 selection:text-white">
       <Hero />
-      <Achievements />
+      <MeetSumit />
       <FeaturedProjects />
+      <ExploreWorks />
       <Services />
-      <Experience />
       <Skills />
+      <Experience />
+      <Achievements />
       <OpenSource />
       <Testimonials />
       <Contact />
-    </>
+    </main>
   )
 }

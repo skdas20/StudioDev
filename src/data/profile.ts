@@ -82,6 +82,12 @@ export interface ProfileData {
     subheadline: string
     socials: Social[]
   }
+  seo: {
+    title: string
+    description: string
+    keywords: string[]
+    ogImage: string
+  }
   stats: Stat[]
   achievements: { label: string; value: string; description?: string }[]
   featuredProjects: Project[]
@@ -116,6 +122,12 @@ export const profileData: ProfileData = {
         icon: 'linkedin',
       },
     ],
+  },
+  seo: {
+    title: 'Sumit Kumar Das | Full Stack & AI Engineer',
+    description: 'Portfolio of Sumit Kumar Das, a Full Stack Developer and AI Engineer specializing in scalable web systems, GenAI, and security.',
+    keywords: ['Full Stack Developer', 'AI Engineer', 'React', 'Next.js', 'Cybersecurity', 'Sumit Kumar Das'],
+    ogImage: '/og.svg',
   },
   stats: [
     { label: 'Brands Delivered', value: '15+' },

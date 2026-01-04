@@ -1,167 +1,182 @@
-# Sumit Kumar Das - Portfolio
+# Modern Portfolio Website
 
-A premium "Product Studio" developer portfolio built with Next.js 14+, TypeScript, Tailwind CSS, and Framer Motion. Designed to be instantly understandable by non-technical audiences while still impressing engineers.
+A sleek, modern portfolio website built with Next.js 15, TypeScript, and Tailwind CSS. Inspired by contemporary design trends with smooth animations and responsive layouts.
 
-## Features
+## 🚀 Features
 
-- 🎨 Premium dark theme with electric cyan accent
-- ✨ Slanted card design with 3D hover effects
-- 🚀 Apple/Vercel-level motion design
-- 📱 Mobile-first responsive layout
-- ♿ Full accessibility compliance
-- 🔍 SEO optimized with meta tags and JSON-LD
-- ⚡ Static export for Cloudflare Pages deployment
+- ⚡ **Next.js 15** with App Router
+- 🎨 **Tailwind CSS** for styling
+- 📱 **Fully Responsive** design
+- ✨ **Smooth Animations** and transitions
+- 🎯 **Sections:**
+  - Hero with animated gradients
+  - Expertise showcase
+  - Project portfolio
+  - Professional experience with accordion
+  - Contact with testimonials
+- 🌈 **Modern UI** with gradient effects
+- 🎭 **Dark theme** optimized
+- ♿ **Accessible** components
 
-## Tech Stack
+## 📦 Getting Started
 
-- **Framework**: Next.js 14+ (App Router)
-- **Language**: TypeScript
-- **Styling**: Tailwind CSS
-- **Animations**: Framer Motion
-- **Icons**: Lucide React
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ 
-- npm or yarn
-
-### Installation
-
+1. **Install dependencies:**
 ```bash
-# Clone the repository
-git clone https://github.com/skdas20/portfolio.git
-cd portfolio
-
-# Install dependencies
 npm install
 ```
 
-### Development
-
+2. **Run development server:**
 ```bash
-# Start development server
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
+3. **Open browser:**
+Navigate to [http://localhost:3000](http://localhost:3000)
 
-### Build
+## 🎨 Customization Guide
 
-```bash
-# Build for production
-npm run build
+### Update Your Information
+
+Edit `app/page.tsx` and replace placeholder content:
+
+#### Hero Section
+```tsx
+<h1>Your Name</h1>
+<h2>Your Title/Role</h2>
 ```
 
-This generates a static export in the `out` directory.
-
-## Deployment to Cloudflare Pages
-
-### Option 1: Git Integration
-
-1. Push your code to GitHub/GitLab
-2. Go to [Cloudflare Pages](https://pages.cloudflare.com/)
-3. Create a new project and connect your repository
-4. Configure build settings:
-   - **Build command**: `npm run build`
-   - **Build output directory**: `out`
-   - **Node.js version**: 18
-5. Deploy!
-
-### Option 2: Direct Upload
-
-1. Build the project locally: `npm run build`
-2. Go to Cloudflare Pages dashboard
-3. Create a new project with "Direct Upload"
-4. Upload the `out` folder
-5. Deploy!
-
-## Customization
-
-### Content
-
-All content is centralized in `src/data/profile.ts`. Edit this file to update:
-
-- Personal information (name, email, socials)
-- Stats (GitHub contributions, LeetCode, etc.)
-- Projects (featured and all)
-- Services
-- Experience timeline
-- Skills
-- Testimonials
-- Open source contributions
-
-### Styling
-
-- **Colors**: Edit `tailwind.config.ts` to change the color palette
-- **Fonts**: Modify font imports in `app/layout.tsx`
-- **Global styles**: Update `app/globals.css`
-
-### Adding Projects
-
-Add new projects to the `projectsData` array in `src/data/profile.ts`:
-
-```typescript
+#### Expertise Section
+Modify the expertise array with your skills:
+```tsx
 {
-  slug: 'project-slug',
-  title: 'Project Title',
-  oneLiner: 'Brief description',
-  category: 'ai-ml', // ai-ml | full-stack | security | blockchain | iot
-  tags: ['React', 'Node.js'],
-  // ... other fields
+  title: 'Your Expertise',
+  icon: '💻',
+  description: 'Your description',
+  skills: ['Skill 1', 'Skill 2'],
+  color: 'from-blue-500 to-cyan-500'
 }
 ```
 
-### Adding Resume
+#### Projects Section
+Update project information in the projects grid
 
-Place your resume PDF at `public/resume.pdf`.
+#### Experience Section
+Replace with your work history
 
-## Project Structure
+#### Contact Section
+- Update email: `your.email@example.com`
+- Update social links (GitHub, LinkedIn, etc.)
+- Modify testimonials
 
-```
-├── app/                    # Next.js App Router pages
-│   ├── layout.tsx         # Root layout with fonts & metadata
-│   ├── page.tsx           # Home page
-│   ├── work/              # Work pages
-│   ├── about/             # About page
-│   ├── writing/           # Writing page
-│   ├── contact/           # Contact page
-│   └── not-found.tsx      # 404 page
-├── src/
-│   ├── components/
-│   │   ├── layout/        # Navbar, Footer, Preloader
-│   │   ├── sections/      # Page sections
-│   │   └── ui/            # Reusable UI components
-│   ├── data/
-│   │   └── profile.ts     # All content data
-│   ├── hooks/             # Custom React hooks
-│   └── lib/               # Utilities
-├── public/                # Static assets
-└── tailwind.config.ts     # Tailwind configuration
+### Styling Customization
+
+#### Colors
+Edit `tailwind.config.ts` to change color scheme:
+```ts
+theme: {
+  extend: {
+    colors: {
+      primary: '#your-color',
+    },
+  },
+}
 ```
 
-## Performance
+#### Fonts
+Modify fonts in `app/layout.tsx`:
+```tsx
+import { YourFont } from "next/font/google";
+```
 
-- Lighthouse score target: 95+ (desktop)
-- Lazy-loaded animations
-- Optimized fonts with next/font
-- Static export for fast loading
+#### Animations
+Adjust animations in `app/globals.css`
 
-## Accessibility
+## 📁 Project Structure
 
-- Keyboard navigable
-- ARIA labels on interactive elements
-- Reduced motion support
-- Good color contrast
+```
+Portfolio/
+├── app/
+│   ├── layout.tsx      # Root layout with navigation
+│   ├── page.tsx        # Main page with all sections
+│   └── globals.css     # Global styles and animations
+├── public/             # Static assets (add your images here)
+├── tailwind.config.ts  # Tailwind configuration
+├── tsconfig.json       # TypeScript configuration
+└── package.json        # Dependencies
+```
 
-## License
+## 🔧 Scripts
 
-MIT License - feel free to use this as a template for your own portfolio!
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run start    # Start production server
+npm run lint     # Run ESLint
+```
 
-## Author
+## 🚀 Deployment
 
-**Sumit Kumar Das**
-- GitHub: [@skdas20](https://github.com/skdas20)
-- LinkedIn: [sumitkumardas-ai](https://linkedin.com/in/sumitkumardas-ai)
-- Email: skdas5405@gmail.com
+### Vercel (Recommended)
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+```
+
+### Other Platforms
+Build the project and deploy the `.next` folder:
+```bash
+npm run build
+```
+
+## 📝 To-Do
+
+- [ ] Add your personal information
+- [ ] Upload project images to `/public`
+- [ ] Update social media links
+- [ ] Add real testimonials
+- [ ] Customize color scheme
+- [ ] Add your resume/CV link
+- [ ] Set up contact form (optional)
+- [ ] Add Google Analytics (optional)
+
+## 🎯 Tips
+
+1. **Images:** Add your project screenshots to `/public/images/`
+2. **SEO:** Update metadata in `app/layout.tsx`
+3. **Icons:** Consider using `lucide-react` or `react-icons`
+4. **Forms:** Add `react-hook-form` for contact forms
+5. **Analytics:** Integrate Google Analytics or Vercel Analytics
+
+## 📱 Responsive Breakpoints
+
+- Mobile: < 768px
+- Tablet: 768px - 1024px
+- Desktop: > 1024px
+
+## 🌟 Enhancement Ideas
+
+- Add blog section
+- Integrate CMS (Contentful, Sanity)
+- Add dark/light theme toggle
+- Implement contact form with email service
+- Add loading animations
+- Create project detail pages
+- Add resume download button
+
+## 🤝 Credits
+
+Built with:
+- [Next.js](https://nextjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [TypeScript](https://www.typescriptlang.org/)
+
+## 📄 License
+
+MIT License - feel free to use this template for your own portfolio!
+
+---
+
+**Ready to customize?** Start by updating the content in `app/page.tsx` with your information! 🎉
